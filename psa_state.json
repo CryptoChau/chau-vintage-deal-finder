@@ -1280,7 +1280,11 @@
 "117540828236": "2026-11-26",
 "880149669588": "2026-11-26",
 "377677086861": "2026-11-26",
-"960241824151": "2026-11-26"
+"960241824151": "2026-11-26",
+"860168029765": "2026-12-08",
+"960218155233": "2026-12-08",
+"960218044307": "2026-12-08",
+"960218126828": "2026-12-08"
 },
 "history": {
 "EN|Promo DP45|Charizard|LV.X|PSA 1": {
@@ -12683,6 +12687,10 @@
 "860121940927": {
 "total": 252.71,
 "last_seen": "2026-11-09"
+},
+"407399318988": {
+"total": 233.6,
+"last_seen": "2026-12-08"
 }
 },
 "JP|Neo|Espeon|Std|PSA 9": {
@@ -13321,8 +13329,8 @@
 },
 "EN|Neo Discovery|Houndour|Std+1st|PSA 9": {
 "117509973014": {
-"total": 113.69,
-"last_seen": "2026-11-09"
+"total": 117.18,
+"last_seen": "2026-12-08"
 },
 "168796032458": {
 "total": 180.21,
@@ -13331,8 +13339,8 @@
 },
 "JP|Neo Discovery|Wooper|Std|PSA 8": {
 "820328837234": {
-"total": 144.01,
-"last_seen": "2026-11-09"
+"total": 148.7,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Kabutops|Std|PSA 7": {
@@ -13343,6 +13351,18 @@
 "168814596713": {
 "total": 228.99,
 "last_seen": "2026-11-09"
+},
+"307321230163": {
+"total": 245.33,
+"last_seen": "2026-12-08"
+},
+"307320393089": {
+"total": 199.24,
+"last_seen": "2026-12-08"
+},
+"960218155233": {
+"total": 84.86,
+"last_seen": "2026-12-08"
 }
 },
 "JP|Neo Discovery|Houndoom|Std|PSA 8": {
@@ -13351,8 +13371,8 @@
 "last_seen": "2026-11-09"
 },
 "287697908803": {
-"total": 180.22,
-"last_seen": "2026-11-09"
+"total": 186.33,
+"last_seen": "2026-12-08"
 },
 "287669922756": {
 "total": 131.43,
@@ -13365,8 +13385,8 @@
 },
 "EN|Neo Discovery|Tyranitar|Std|PSA 1": {
 "900073017881": {
-"total": 193.51,
-"last_seen": "2026-11-09"
+"total": 200.15,
+"last_seen": "2026-12-08"
 },
 "287642369581": {
 "total": 158.04,
@@ -13375,6 +13395,10 @@
 "900001999501": {
 "total": 166.91,
 "last_seen": "2026-11-09"
+},
+"117532453781": {
+"total": 190.93,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Umbreon|Std|PSA 4": {
@@ -13389,8 +13413,8 @@
 "last_seen": "2026-11-09"
 },
 "128180234423": {
-"total": 104.82,
-"last_seen": "2026-11-09"
+"total": 107.96,
+"last_seen": "2026-12-08"
 },
 "960098560198": {
 "total": 95.93,
@@ -13399,18 +13423,34 @@
 "960098542749": {
 "total": 95.93,
 "last_seen": "2026-11-09"
+},
+"117547952812": {
+"total": 75.71,
+"last_seen": "2026-12-08"
+},
+"900107155348": {
+"total": 163.27,
+"last_seen": "2026-12-08"
+},
+"960218059971": {
+"total": 120.81,
+"last_seen": "2026-12-08"
+},
+"257855324953": {
+"total": 179.58,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Teddiursa|Std|PSA 7": {
 "128180239431": {
-"total": 112.81,
-"last_seen": "2026-11-09"
+"total": 98.74,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Larvitar|Std|PSA 9": {
 "128180237874": {
-"total": 104.82,
-"last_seen": "2026-11-09"
+"total": 107.96,
+"last_seen": "2026-12-08"
 },
 "960098538842": {
 "total": 82.62,
@@ -13423,8 +13463,8 @@
 },
 "EN|Neo Discovery|Unown|Std|PSA 8": {
 "128180236492": {
-"total": 104.82,
-"last_seen": "2026-11-09"
+"total": 107.96,
+"last_seen": "2026-12-08"
 },
 "117476708985": {
 "total": 252.9,
@@ -13433,12 +13473,16 @@
 "860045270796": {
 "total": 135.87,
 "last_seen": "2026-11-09"
+},
+"960218122361": {
+"total": 84.86,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Poliwhirl|Std|PSA 8": {
 "128180227382": {
-"total": 95.95,
-"last_seen": "2026-11-09"
+"total": 98.74,
+"last_seen": "2026-12-08"
 },
 "298688392317": {
 "total": 56.05,
@@ -13453,12 +13497,12 @@
 },
 "EN|Neo Discovery|Unown|Std+1st|PSA 8": {
 "267836015906": {
-"total": 202.39,
-"last_seen": "2026-11-09"
+"total": 209.38,
+"last_seen": "2026-12-08"
 },
 "307267052191": {
-"total": 46.94,
-"last_seen": "2026-11-09"
+"total": 47.61,
+"last_seen": "2026-12-08"
 },
 "168796016844": {
 "total": 51.6,
@@ -13467,30 +13511,38 @@
 "128127467392": {
 "total": 206.83,
 "last_seen": "2026-11-09"
+},
+"880091375534": {
+"total": 200.16,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Forretress|Std+1st|PSA 7": {
 "267836015911": {
-"total": 184.65,
-"last_seen": "2026-11-09"
+"total": 190.94,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Ursaring|Std+1st|PSA 7": {
 "267836015913": {
-"total": 246.74,
-"last_seen": "2026-11-09"
+"total": 255.47,
+"last_seen": "2026-12-08"
+},
+"820355021910": {
+"total": 61.88,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Houndoom|EX|PSA 5": {
 "960164135946": {
-"total": 113.68,
-"last_seen": "2026-11-09"
+"total": 117.17,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Ursaring|Std|PSA 7": {
 "900071476734": {
-"total": 201.51,
-"last_seen": "2026-11-09"
+"total": 208.45,
+"last_seen": "2026-12-08"
 },
 "900011970550": {
 "total": 246.74,
@@ -13499,6 +13551,14 @@
 "336806297443": {
 "total": 93.74,
 "last_seen": "2026-11-08"
+},
+"960180542807": {
+"total": 209.38,
+"last_seen": "2026-12-08"
+},
+"960180542617": {
+"total": 209.38,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Houndour|Std|PSA 8": {
@@ -13509,12 +13569,24 @@
 "307259314706": {
 "total": 273.35,
 "last_seen": "2026-11-09"
+},
+"920225157417": {
+"total": 283.13,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Smeargle|Std|PSA 7": {
 "860119757009": {
-"total": 149.17,
-"last_seen": "2026-11-09"
+"total": 154.06,
+"last_seen": "2026-12-08"
+},
+"237204488396": {
+"total": 135.63,
+"last_seen": "2026-12-08"
+},
+"880103972225": {
+"total": 209.38,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Dunsparce|Std+1st|PSA 8": {
@@ -13539,8 +13611,8 @@
 },
 "EN|Neo Discovery|Yanma|Std|PSA 1": {
 "307269797736": {
-"total": 113.7,
-"last_seen": "2026-11-09"
+"total": 117.19,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Smeargle|Std|PSA 9": {
@@ -13555,6 +13627,10 @@
 "407227058601": {
 "total": 122.57,
 "last_seen": "2026-11-08"
+},
+"960218053397": {
+"total": 144.77,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Unown|Std+1st|PSA 6": {
@@ -13565,8 +13641,8 @@
 },
 "EN|Neo Discovery|Hitmontop|Std|PSA 9": {
 "117507189881": {
-"total": 215.7,
-"last_seen": "2026-11-09"
+"total": 223.21,
+"last_seen": "2026-12-08"
 },
 "377523194361": {
 "total": 91.51,
@@ -13575,22 +13651,34 @@
 "227604110097": {
 "total": 149.17,
 "last_seen": "2026-11-09"
+},
+"307307173761": {
+"total": 186.33,
+"last_seen": "2026-12-08"
+},
+"960218044307": {
+"total": 84.86,
+"last_seen": "2026-12-08"
+},
+"287720540148": {
+"total": 209.38,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Forretress|Std|PSA 1": {
 "307268918331": {
-"total": 113.7,
-"last_seen": "2026-11-09"
+"total": 117.19,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Magnemite|Std+1st|PSA 8": {
 "960158894241": {
-"total": 158.03,
-"last_seen": "2026-11-09"
+"total": 163.26,
+"last_seen": "2026-12-08"
 },
 "257835445819": {
-"total": 202.39,
-"last_seen": "2026-11-09"
+"total": 209.38,
+"last_seen": "2026-12-08"
 },
 "267825660409": {
 "total": 202.39,
@@ -13603,12 +13691,16 @@
 },
 "EN|Neo Discovery|Poliwrath|Std|PSA 1": {
 "900068667494": {
-"total": 113.7,
-"last_seen": "2026-11-09"
+"total": 117.19,
+"last_seen": "2026-12-08"
 },
 "117488562314": {
 "total": 202.39,
 "last_seen": "2026-11-09"
+},
+"880143928938": {
+"total": 172.49,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Mareep|Std+1st|PSA 9": {
@@ -13623,22 +13715,22 @@
 "last_seen": "2026-11-09"
 },
 "900053868415": {
-"total": 222.67,
-"last_seen": "2026-11-09"
+"total": 225.43,
+"last_seen": "2026-12-08"
 },
 "307244755272": {
 "total": 202.38,
 "last_seen": "2026-11-09"
 },
 "227604827325": {
-"total": 182.49,
-"last_seen": "2026-11-09"
+"total": 177.17,
+"last_seen": "2026-12-08"
 }
 },
 "JP|Neo Discovery|Ursaring|Std|PSA 9": {
 "377622893912": {
-"total": 141.19,
-"last_seen": "2026-11-09"
+"total": 145.77,
+"last_seen": "2026-12-08"
 },
 "800768724972": {
 "total": 135.86,
@@ -13647,34 +13739,46 @@
 "366839299903": {
 "total": 245.12,
 "last_seen": "2026-11-26"
+},
+"137945025634": {
+"total": 132.84,
+"last_seen": "2026-12-08"
 }
 },
 "JP|Neo Discovery|Eevee|Std|PSA 9": {
 "377622872909": {
-"total": 134.98,
-"last_seen": "2026-11-09"
+"total": 137.47,
+"last_seen": "2026-12-08"
 },
 "227588020734": {
 "total": 244.88,
 "last_seen": "2026-11-09"
+},
+"366864781896": {
+"total": 223.21,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Larvitar|Std+1st|PSA 8": {
 "307267051051": {
-"total": 48.54,
-"last_seen": "2026-11-09"
+"total": 49.26,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Omanyte|Std+1st|PSA 8": {
 "307267049867": {
-"total": 48.54,
-"last_seen": "2026-11-09"
+"total": 49.26,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Hoppip|Std+1st|PSA 9": {
 "307267047933": {
-"total": 59.53,
-"last_seen": "2026-11-09"
+"total": 60.59,
+"last_seen": "2026-12-08"
+},
+"117525728914": {
+"total": 135.63,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Unown|Std|PSA 1": {
@@ -13703,8 +13807,8 @@
 },
 "EN|Neo Discovery|Scizor|Std|PSA 1": {
 "900063489677": {
-"total": 131.43,
-"last_seen": "2026-11-09"
+"total": 135.62,
+"last_seen": "2026-12-08"
 },
 "900045323402": {
 "total": 201.51,
@@ -13713,8 +13817,8 @@
 },
 "JP|Neo Discovery|Eevee|Std|PSA 6": {
 "820312115982": {
-"total": 113.69,
-"last_seen": "2026-11-09"
+"total": 104.58,
+"last_seen": "2026-12-08"
 }
 },
 "JP|Neo|Houndoom|Std|PSA 8": {
@@ -13731,6 +13835,14 @@
 "407337300238": {
 "total": 94.09,
 "last_seen": "2026-11-09"
+},
+"407404252512": {
+"total": 89.8,
+"last_seen": "2026-12-08"
+},
+"820358678727": {
+"total": 121.65,
+"last_seen": "2026-12-08"
 }
 },
 "JP|Neo Discovery|Forretress|Std|PSA 9": {
@@ -13745,6 +13857,14 @@
 "407337226880": {
 "total": 99.03,
 "last_seen": "2026-11-09"
+},
+"407404252550": {
+"total": 94.44,
+"last_seen": "2026-12-08"
+},
+"377641521574": {
+"total": 148.53,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Scizor|Std|PSA 6": {
@@ -13767,6 +13887,14 @@
 "377497632228": {
 "total": 110.1,
 "last_seen": "2026-11-08"
+},
+"117552659284": {
+"total": 107.97,
+"last_seen": "2026-12-08"
+},
+"820340122419": {
+"total": 98.75,
+"last_seen": "2026-12-08"
 }
 },
 "JP|Neo Discovery|Beedrill|Std|PSA 9": {
@@ -13799,6 +13927,18 @@
 "377523299770": {
 "total": 78.22,
 "last_seen": "2026-11-09"
+},
+"307321228205": {
+"total": 198.31,
+"last_seen": "2026-12-08"
+},
+"960218126828": {
+"total": 84.86,
+"last_seen": "2026-12-08"
+},
+"307279031210": {
+"total": 140.22,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Yanma|Std|PSA 8": {
@@ -13809,6 +13949,10 @@
 "377575831828": {
 "total": 122.57,
 "last_seen": "2026-11-09"
+},
+"900085525757": {
+"total": 126.4,
+"last_seen": "2026-12-08"
 }
 },
 "JP|Neo|Espeon|Std|PSA 6": {
@@ -13821,12 +13965,24 @@
 "820294565309": {
 "total": 205.05,
 "last_seen": "2026-11-09"
+},
+"307322081460": {
+"total": 254.55,
+"last_seen": "2026-12-08"
+},
+"800936767077": {
+"total": 248.33,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Scizor|Std|PSA 7": {
 "860096778101": {
 "total": 158.04,
 "last_seen": "2026-11-09"
+},
+"336934360342": {
+"total": 138.21,
+"last_seen": "2026-12-08"
 }
 },
 "JP|Neo|Forretress|Std|PSA 8": {
@@ -13853,6 +14009,10 @@
 "298730356513": {
 "total": 113.7,
 "last_seen": "2026-11-09"
+},
+"900150507838": {
+"total": 106.13,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Politoed|Std|PSA 7": {
@@ -13879,24 +14039,44 @@
 "800827884190": {
 "total": 135.87,
 "last_seen": "2026-11-09"
+},
+"960218172088": {
+"total": 66.88,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Smeargle|Std+1st|PSA 8": {
 "900046804473": {
 "total": 87.08,
 "last_seen": "2026-11-09"
+},
+"820429052366": {
+"total": 71.09,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Magnemite|Std+1st|PSA 7": {
 "267825660401": {
 "total": 127.0,
 "last_seen": "2026-11-09"
+},
+"860129934360": {
+"total": 71.09,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Yanma|Std+1st|PSA 7": {
 "267825660408": {
 "total": 202.39,
 "last_seen": "2026-11-09"
+},
+"407371934442": {
+"total": 208.45,
+"last_seen": "2026-12-08"
+},
+"960180542610": {
+"total": 255.47,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Forretress|Std+1st|PSA 8": {
@@ -13915,12 +14095,20 @@
 "128127435005": {
 "total": 201.51,
 "last_seen": "2026-11-09"
+},
+"307311214700": {
+"total": 177.11,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Politoed|Std|PSA 1": {
 "287683388826": {
 "total": 140.3,
 "last_seen": "2026-11-09"
+},
+"206725875133": {
+"total": 149.46,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Politoed|Std+1st|PSA 9": {
@@ -13941,6 +14129,14 @@
 "860125105048": {
 "total": 245.47,
 "last_seen": "2026-11-09"
+},
+"137990871300": {
+"total": 255.47,
+"last_seen": "2026-12-08"
+},
+"377641512723": {
+"total": 185.4,
+"last_seen": "2026-12-08"
 }
 },
 "JP|Neo Discovery|Yanma|Std|PSA 9": {
@@ -13949,8 +14145,16 @@
 "last_seen": "2026-11-09"
 },
 "407383239935": {
-"total": 187.62,
-"last_seen": "2026-11-26"
+"total": 189.49,
+"last_seen": "2026-12-08"
+},
+"407398751607": {
+"total": 159.1,
+"last_seen": "2026-12-08"
+},
+"377641512380": {
+"total": 170.66,
+"last_seen": "2026-12-08"
 }
 },
 "JP|Neo Discovery|Tyranitar|Std|PSA 8": {
@@ -13993,6 +14197,10 @@
 "168796005847": {
 "total": 113.69,
 "last_seen": "2026-11-09"
+},
+"117526831046": {
+"total": 80.31,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Tyranitar|Std|PSA 7": {
@@ -14005,14 +14213,22 @@
 "last_seen": "2026-11-09"
 },
 "307273446209": {
-"total": 264.44,
-"last_seen": "2026-11-09"
+"total": 273.86,
+"last_seen": "2026-12-08"
+},
+"287732629972": {
+"total": 223.21,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Scizor|Std|PSA 8": {
 "227580642049": {
 "total": 224.57,
 "last_seen": "2026-11-09"
+},
+"960218112840": {
+"total": 84.86,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Tyranitar|Std|PSA 5": {
@@ -14029,6 +14245,14 @@
 "860073432037": {
 "total": 78.28,
 "last_seen": "2026-11-09"
+},
+"900150511843": {
+"total": 106.13,
+"last_seen": "2026-12-08"
+},
+"307280138513": {
+"total": 103.35,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Xatu|Std|PSA 9": {
@@ -14051,6 +14275,18 @@
 "840048228643": {
 "total": 201.5,
 "last_seen": "2026-11-09"
+},
+"117560613314": {
+"total": 157.74,
+"last_seen": "2026-12-08"
+},
+"307320632333": {
+"total": 260.08,
+"last_seen": "2026-12-08"
+},
+"840119716125": {
+"total": 268.37,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Kakuna|Std|PSA 9": {
@@ -14083,30 +14319,62 @@
 "398345878533": {
 "total": 238.17,
 "last_seen": "2026-11-09"
+},
+"307304915543": {
+"total": 209.37,
+"last_seen": "2026-12-08"
+},
+"307279277271": {
+"total": 163.27,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Omanyte|Std|PSA 8": {
 "960088435189": {
 "total": 53.8,
 "last_seen": "2026-11-09"
+},
+"128228148858": {
+"total": 117.18,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Espeon|Std|PSA 9": {
 "920050918317": {
 "total": 155.15,
 "last_seen": "2026-11-09"
+},
+"960218042807": {
+"total": 204.68,
+"last_seen": "2026-12-08"
+},
+"377635987770": {
+"total": 149.44,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Tyranitar|Std|PSA 8": {
 "407298601446": {
 "total": 120.94,
 "last_seen": "2026-11-09"
+},
+"307320253443": {
+"total": 246.25,
+"last_seen": "2026-12-08"
+},
+"960218114569": {
+"total": 120.81,
+"last_seen": "2026-12-08"
 }
 },
 "JP|Neo|Yanma|Std|PSA 9": {
 "227572152195": {
 "total": 104.82,
 "last_seen": "2026-11-09"
+},
+"168851739558": {
+"total": 117.18,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Unown|Std+1st|PSA 5": {
@@ -14185,6 +14453,14 @@
 "168796010889": {
 "total": 78.21,
 "last_seen": "2026-11-09"
+},
+"267866658367": {
+"total": 163.28,
+"last_seen": "2026-12-08"
+},
+"860168029765": {
+"total": 66.47,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Omanyte|Std+1st|PSA 9": {
@@ -14241,18 +14517,42 @@
 "287647783468": {
 "total": 143.42,
 "last_seen": "2026-11-09"
+},
+"900150511517": {
+"total": 167.9,
+"last_seen": "2026-12-08"
+},
+"198824412231": {
+"total": 117.19,
+"last_seen": "2026-12-08"
+},
+"327465441162": {
+"total": 131.02,
+"last_seen": "2026-12-08"
+},
+"137925348060": {
+"total": 121.8,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Caterpie|Std+1st|PSA 8": {
 "860040971424": {
 "total": 152.9,
 "last_seen": "2026-11-09"
+},
+"860194312048": {
+"total": 157.93,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Espeon|Std+1st|PSA 7": {
 "900010551013": {
 "total": 261.84,
 "last_seen": "2026-11-09"
+},
+"900141029499": {
+"total": 263.76,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Poliwag|Std|PSA 9": {
@@ -14265,6 +14565,10 @@
 "366728228339": {
 "total": 87.09,
 "last_seen": "2026-11-09"
+},
+"287753824679": {
+"total": 253.47,
+"last_seen": "2026-12-08"
 }
 },
 "JP|Neo Discovery|Tyrogue|Std|PSA 9": {
@@ -14293,12 +14597,20 @@
 "960039071141": {
 "total": 84.16,
 "last_seen": "2026-11-09"
+},
+"900154609057": {
+"total": 190.02,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Scizor|Std|PSA 9": {
 "960039071079": {
 "total": 119.69,
 "last_seen": "2026-11-09"
+},
+"920211436971": {
+"total": 131.02,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Poliwrath|Std|PSA 7": {
@@ -14311,12 +14623,20 @@
 "960039071098": {
 "total": 119.69,
 "last_seen": "2026-11-09"
+},
+"900150512079": {
+"total": 117.19,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Scizor|Std+1st|PSA 6": {
 "178568126819": {
 "total": 193.02,
 "last_seen": "2026-11-09"
+},
+"227635470695": {
+"total": 264.64,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Smeargle|Std|PSA 10": {
@@ -14329,6 +14649,10 @@
 "117452447426": {
 "total": 55.15,
 "last_seen": "2026-11-09"
+},
+"117529146812": {
+"total": 57.27,
+"last_seen": "2026-12-08"
 }
 },
 "JP|Neo|Butterfree|Std|PSA 8": {
@@ -14393,6 +14717,10 @@
 "307206900430": {
 "total": 143.42,
 "last_seen": "2026-11-09"
+},
+"117552728277": {
+"total": 119.02,
+"last_seen": "2026-12-08"
 }
 },
 "JP|Neo Discovery|Scizor|Std|PSA 8": {
@@ -14401,8 +14729,8 @@
 "last_seen": "2026-11-09"
 },
 "820385450265": {
-"total": 123.82,
-"last_seen": "2026-11-26"
+"total": 126.4,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Beedrill|Std+1st|PSA 8": {
@@ -14415,6 +14743,10 @@
 "158358996045": {
 "total": 202.39,
 "last_seen": "2026-11-09"
+},
+"267844572188": {
+"total": 209.38,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Forretress|Std|PSA 2": {
@@ -14433,12 +14765,24 @@
 "377520273371": {
 "total": 101.23,
 "last_seen": "2026-11-09"
+},
+"900150511639": {
+"total": 140.24,
+"last_seen": "2026-12-08"
+},
+"327467013945": {
+"total": 104.52,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Unown|Std|PSA 6": {
 "336811052276": {
 "total": 68.41,
 "last_seen": "2026-11-09"
+},
+"327467047527": {
+"total": 67.41,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Eevee|Std|PSA 6": {
@@ -17059,6 +17403,10 @@
 "206529966056": {
 "total": 138.06,
 "last_seen": "2026-11-09"
+},
+"377633690236": {
+"total": 186.33,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Base Set Shadowless|Machamp|Std+1st|PSA 3": {
@@ -46535,14 +46883,14 @@
 },
 "EN|Neo Discovery|Weedle|Std+1st|PSA 9": {
 "960168761207": {
-"total": 68.95,
-"last_seen": "2026-11-09"
+"total": 70.29,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Poliwag|Std+1st|PSA 9": {
 "960168760433": {
-"total": 75.22,
-"last_seen": "2026-11-09"
+"total": 76.76,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Houndoom|Std+1st|PSA 6": {
@@ -46555,6 +46903,26 @@
 "407337256950": {
 "total": 74.31,
 "last_seen": "2026-11-09"
+},
+"900148679833": {
+"total": 135.63,
+"last_seen": "2026-12-08"
+},
+"198824411627": {
+"total": 80.31,
+"last_seen": "2026-12-08"
+},
+"960218097548": {
+"total": 72.87,
+"last_seen": "2026-12-08"
+},
+"206709809813": {
+"total": 85.08,
+"last_seen": "2026-12-08"
+},
+"960180542602": {
+"total": 140.24,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Discovery|Scyther|Std+1st|PSA 9": {
@@ -47039,6 +47407,10 @@
 "860119121878": {
 "total": 252.71,
 "last_seen": "2026-11-09"
+},
+"960223892167": {
+"total": 163.27,
+"last_seen": "2026-12-08"
 }
 },
 "JP|Neo|Pichu|Std|PSA 9": {
@@ -47109,6 +47481,10 @@
 "407382353558": {
 "total": 151.37,
 "last_seen": "2026-11-26"
+},
+"137991600368": {
+"total": 139.04,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Revelation|Raichu|Std|PSA 9": {
@@ -47405,6 +47781,10 @@
 "860116064503": {
 "total": 246.74,
 "last_seen": "2026-11-09"
+},
+"840199094659": {
+"total": 255.46,
+"last_seen": "2026-12-08"
 }
 },
 "JP|Neo|Skarmory|Std|PSA 8": {
@@ -47429,8 +47809,8 @@
 "last_seen": "2026-11-09"
 },
 "307273425354": {
-"total": 126.41,
-"last_seen": "2026-11-09"
+"total": 123.61,
+"last_seen": "2026-12-08"
 },
 "800896355661": {
 "total": 157.16,
@@ -47449,6 +47829,10 @@
 "137960551705": {
 "total": 283.55,
 "last_seen": "2026-11-26"
+},
+"800989540628": {
+"total": 209.38,
+"last_seen": "2026-12-08"
 }
 },
 "JP|Neo Premium File|Eevee|Std|PSA 9": {
@@ -48033,6 +48417,10 @@
 "840108316066": {
 "total": 223.68,
 "last_seen": "2026-11-09"
+},
+"206755234657": {
+"total": 132.84,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Revelation|Parasect|Std|PSA 10": {
@@ -48785,8 +49173,8 @@
 },
 "JP|Neo Discovery|Wobbuffet|Std|PSA 9": {
 "307273416933": {
-"total": 165.4,
-"last_seen": "2026-11-09"
+"total": 148.47,
+"last_seen": "2026-12-08"
 }
 },
 "JP|Neo|Dark Houndoom|Std|PSA 1": {
@@ -49623,6 +50011,14 @@
 "377632170140": {
 "total": 100.4,
 "last_seen": "2026-11-09"
+},
+"377700927086": {
+"total": 103.36,
+"last_seen": "2026-12-08"
+},
+"960218090920": {
+"total": 72.87,
+"last_seen": "2026-12-08"
 }
 },
 "EN|Neo Revelation|Ho Oh|Std|PSA 3": {
@@ -53133,8 +53529,12 @@
 },
 "JP|Neo Discovery|Kabutops|Std|PSA 9": {
 "820398605189": {
-"total": 221.75,
-"last_seen": "2026-11-26"
+"total": 226.89,
+"last_seen": "2026-12-08"
+},
+"377641521089": {
+"total": 227.81,
+"last_seen": "2026-12-08"
 }
 },
 "JP|Neo|Sentret|Std|PSA 9": {
@@ -53269,8 +53669,8 @@
 },
 "JP|Neo Discovery|Slowbro|Std|PSA 8": {
 "920182886526": {
-"total": 233.3,
-"last_seen": "2026-11-26"
+"total": 236.69,
+"last_seen": "2026-12-08"
 }
 },
 "JP|Neo Genesis|Wooper|Std|PSA 3": {
@@ -53477,8 +53877,16 @@
 },
 "JP|Neo Discovery|Smeargle|Std|PSA 9": {
 "407383281191": {
-"total": 178.64,
-"last_seen": "2026-11-26"
+"total": 176.59,
+"last_seen": "2026-12-08"
+},
+"137950140827": {
+"total": 173.98,
+"last_seen": "2026-12-08"
+},
+"377641512933": {
+"total": 138.39,
+"last_seen": "2026-12-08"
 }
 },
 "JP|Neo Premium File|Eevee|Std|PSA 6": {
@@ -53561,8 +53969,8 @@
 },
 "JP|Neo Discovery|Kakuna|Std|PSA 10": {
 "860168342659": {
-"total": 137.31,
-"last_seen": "2026-11-26"
+"total": 140.24,
+"last_seen": "2026-12-08"
 }
 },
 "JP|Neo|Light Jolteon|Std|PSA 8": {
@@ -53669,6 +54077,388 @@
 "206740479636": {
 "total": 277.9,
 "last_seen": "2026-12-07"
+}
+},
+"EN|Neo Discovery|Houndour|Std|PSA 7": {
+"336934360346": {
+"total": 186.74,
+"last_seen": "2026-12-08"
+},
+"117558754526": {
+"total": 117.19,
+"last_seen": "2026-12-08"
+},
+"900148515570": {
+"total": 160.51,
+"last_seen": "2026-12-08"
+},
+"198792935813": {
+"total": 186.32,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Umbreon|EX+1st|PSA 6": {
+"168912450706": {
+"total": 206.63,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Politoed|Std+1st|PSA 1": {
+"206754094692": {
+"total": 255.47,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Spinarak|Std+1st|PSA 8": {
+"237232672054": {
+"total": 60.02,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Hitmontop|Std+1st|PSA 8": {
+"820447218967": {
+"total": 209.38,
+"last_seen": "2026-12-08"
+},
+"206690475811": {
+"total": 264.65,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Smeargle|EX|PSA 6": {
+"940150336388": {
+"total": 135.62,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Politoed|Std|PSA 3": {
+"237232000249": {
+"total": 144.84,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Wobbuffet|Std|PSA 7": {
+"307321230693": {
+"total": 117.19,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Smeargle|Std|PSA 8": {
+"117559273392": {
+"total": 260.08,
+"last_seen": "2026-12-08"
+},
+"860171833827": {
+"total": 209.37,
+"last_seen": "2026-12-08"
+},
+"257846331582": {
+"total": 209.38,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Metapod|Std+1st|PSA 8": {
+"128236211764": {
+"total": 65.25,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Wobbuffet|Std+1st|PSA 4": {
+"168908628075": {
+"total": 202.7,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Houndour|Std|PSA 9": {
+"307320634193": {
+"total": 136.55,
+"last_seen": "2026-12-08"
+}
+},
+"JP|Neo Discovery|Hitmontop|Std|PSA 9": {
+"366861195291": {
+"total": 163.31,
+"last_seen": "2026-12-08"
+},
+"307278176706": {
+"total": 126.41,
+"last_seen": "2026-12-08"
+},
+"960182711357": {
+"total": 144.77,
+"last_seen": "2026-12-08"
+}
+},
+"JP|Neo Discovery|Sentret|Std|PSA 9": {
+"900146552395": {
+"total": 102.75,
+"last_seen": "2026-12-08"
+}
+},
+"JP|Neo Discovery|Forretress|Std|PSA 7": {
+"900146549266": {
+"total": 131.93,
+"last_seen": "2026-12-08"
+}
+},
+"JP|Neo Discovery|Umbreon|Std|PSA 8": {
+"840190464116": {
+"total": 185.4,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Politoed|Std|PSA 8": {
+"137983021907": {
+"total": 241.65,
+"last_seen": "2026-12-08"
+},
+"960218104427": {
+"total": 72.87,
+"last_seen": "2026-12-08"
+}
+},
+"JP|Neo Discovery|Sentret|Std|PSA 10": {
+"336927125694": {
+"total": 253.63,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Spinarak|Std|PSA 9": {
+"920211436991": {
+"total": 66.49,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Scyther|Std|PSA 9": {
+"147710370151": {
+"total": 126.41,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Wobbuffet|Std|PSA 8": {
+"900138518993": {
+"total": 117.18,
+"last_seen": "2026-12-08"
+},
+"960218131674": {
+"total": 72.87,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Wooper|Std|PSA 7": {
+"128228155093": {
+"total": 117.18,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Kabuto|Std|PSA 8": {
+"128228146059": {
+"total": 117.18,
+"last_seen": "2026-12-08"
+},
+"820377059272": {
+"total": 125.21,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Espeon|Std|PSA 8": {
+"128228134886": {
+"total": 209.37,
+"last_seen": "2026-12-08"
+}
+},
+"JP|Neo Discovery|Espeon|Std|PSA 7": {
+"880167649738": {
+"total": 190.94,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Tyranitar|Std|PSA 6": {
+"117551662997": {
+"total": 195.53,
+"last_seen": "2026-12-08"
+}
+},
+"JP|Neo Discovery|Chansey|Std|PSA 9": {
+"137976111600": {
+"total": 157.96,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Dunsparce|Std|PSA 9": {
+"147699664797": {
+"total": 72.93,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Umbreon|Std|PSA 6": {
+"117540636788": {
+"total": 163.27,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Hitmontop|Std|PSA 8": {
+"900146788871": {
+"total": 172.49,
+"last_seen": "2026-12-08"
+},
+"307279015016": {
+"total": 144.84,
+"last_seen": "2026-12-08"
+}
+},
+"JP|Neo Discovery|Politoed|Std|PSA 6": {
+"237195051372": {
+"total": 94.13,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Houndoom|Std|PSA 5": {
+"960218326084": {
+"total": 116.51,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Beedrill|Std|PSA 8": {
+"960218072449": {
+"total": 72.87,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Kabutops|Std|PSA 9": {
+"960218049105": {
+"total": 204.68,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Houndoom|Std|PSA 9": {
+"960218047491": {
+"total": 204.68,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Ursaring|Std+1st|PSA 8": {
+"128203933438": {
+"total": 232.41,
+"last_seen": "2026-12-08"
+}
+},
+"JP|Neo Discovery|Hitmontop|Std|PSA 6": {
+"820370395732": {
+"total": 119.66,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Natu|Std|PSA 9": {
+"840142639513": {
+"total": 52.65,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Houndoom|Std|PSA 6": {
+"900101680637": {
+"total": 171.58,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Espeon|Std|PSA 6": {
+"900101663826": {
+"total": 180.8,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Xatu|Std+1st|PSA 7": {
+"800934454300": {
+"total": 63.81,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Kabutops|Std|PSA 6": {
+"307287369183": {
+"total": 107.97,
+"last_seen": "2026-12-08"
+}
+},
+"JP|Neo|Houndoom|Std|PSA 9": {
+"168868859976": {
+"total": 245.33,
+"last_seen": "2026-12-08"
+}
+},
+"JP|Neo Discovery|Houndour|Std|PSA 6": {
+"820358670309": {
+"total": 117.18,
+"last_seen": "2026-12-08"
+}
+},
+"JP|Neo Discovery|Mareep|Std|PSA 9": {
+"820355368542": {
+"total": 141.31,
+"last_seen": "2026-12-08"
+},
+"377641499747": {
+"total": 139.31,
+"last_seen": "2026-12-08"
+}
+},
+"JP|Neo Discovery|Tyranitar|Std|PSA 9": {
+"168862932600": {
+"total": 273.9,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Umbreon|Std|PSA 7": {
+"198792935786": {
+"total": 190.93,
+"last_seen": "2026-12-08"
+}
+},
+"JP|Neo Discovery|Yanma|Std|PSA 7": {
+"366807386008": {
+"total": 72.93,
+"last_seen": "2026-12-08"
+}
+},
+"JP|Neo Discovery|Spinarak|Std|PSA 10": {
+"377641529517": {
+"total": 230.58,
+"last_seen": "2026-12-08"
+}
+},
+"JP|Neo Discovery|Hoppip|Std|PSA 9": {
+"377641522203": {
+"total": 81.23,
+"last_seen": "2026-12-08"
+}
+},
+"JP|Neo Discovery|Hoppip|Std|PSA 10": {
+"377641522082": {
+"total": 250.86,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Magnemite|Std+1st|PSA 9": {
+"960180542604": {
+"total": 255.47,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Espeon|EX|PSA 6": {
+"128185830140": {
+"total": 273.91,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Wooper|Std+1st|PSA 6": {
+"117513243410": {
+"total": 80.31,
+"last_seen": "2026-12-08"
+}
+},
+"EN|Neo Discovery|Wobbuffet|Std|PSA 6": {
+"900078796226": {
+"total": 94.15,
+"last_seen": "2026-12-08"
 }
 }
 }
