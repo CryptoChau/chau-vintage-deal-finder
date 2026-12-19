@@ -834,7 +834,11 @@
 "860168029765": "2026-12-08",
 "960218155233": "2026-12-08",
 "960218044307": "2026-12-08",
-"960218126828": "2026-12-08"
+"960218126828": "2026-12-08",
+"820288838538": "2026-12-19",
+"820342695838": "2026-12-19",
+"407274955213": "2026-12-19",
+"407415585447": "2026-12-19"
 },
 "history": {
 "EN|Promo DP45|Charizard|LV.X|PSA 1": {
@@ -1249,16 +1253,16 @@
 "last_seen": "2026-11-09"
 },
 "206671095599": {
-"total": 202.35,
-"last_seen": "2026-11-09"
+"total": 212.42,
+"last_seen": "2026-12-19"
 },
 "307256346188": {
 "total": 242.31,
 "last_seen": "2026-11-09"
 },
 "178332602976": {
-"total": 202.38,
-"last_seen": "2026-11-09"
+"total": 193.71,
+"last_seen": "2026-12-19"
 },
 "800878789398": {
 "total": 202.38,
@@ -1271,6 +1275,22 @@
 "307273923375": {
 "total": 224.55,
 "last_seen": "2026-11-09"
+},
+"336919748133": {
+"total": 197.08,
+"last_seen": "2026-12-19"
+},
+"800901556022": {
+"total": 165.59,
+"last_seen": "2026-12-19"
+},
+"287791338289": {
+"total": 180.83,
+"last_seen": "2026-12-19"
+},
+"117554613546": {
+"total": 165.6,
+"last_seen": "2026-12-19"
 }
 },
 "EN|Promo XY69|Rayquaza|EX|PSA 1": {
@@ -1301,6 +1321,14 @@
 "257817651435": {
 "total": 149.17,
 "last_seen": "2026-11-09"
+},
+"128255881272": {
+"total": 137.47,
+"last_seen": "2026-12-19"
+},
+"840200891335": {
+"total": 132.8,
+"last_seen": "2026-12-19"
 }
 },
 "EN|EX Deoxys|Rayquaza|Std|PSA 7": {
@@ -1315,8 +1343,8 @@
 "last_seen": "2026-11-09"
 },
 "158257821946": {
-"total": 261.84,
-"last_seen": "2026-11-09"
+"total": 264.74,
+"last_seen": "2026-12-19"
 },
 "227577628885": {
 "total": 273.35,
@@ -1337,12 +1365,20 @@
 "940012162310": {
 "total": 273.26,
 "last_seen": "2026-11-09"
+},
+"257889199192": {
+"total": 254.72,
+"last_seen": "2026-12-19"
+},
+"168896921421": {
+"total": 249.95,
+"last_seen": "2026-12-19"
 }
 },
 "EN|Promo XY69|Rayquaza|EX|PSA 5": {
 "178565837432": {
-"total": 202.38,
-"last_seen": "2026-11-09"
+"total": 165.59,
+"last_seen": "2026-12-19"
 },
 "287697529254": {
 "total": 166.91,
@@ -1351,6 +1387,22 @@
 "307214163169": {
 "total": 224.57,
 "last_seen": "2026-11-09"
+},
+"336934878598": {
+"total": 150.6,
+"last_seen": "2026-12-19"
+},
+"117555374864": {
+"total": 117.8,
+"last_seen": "2026-12-19"
+},
+"407415585447": {
+"total": 114.03,
+"last_seen": "2026-12-19"
+},
+"117555558860": {
+"total": 167.46,
+"last_seen": "2026-12-19"
 }
 },
 "EN|XY Roaring Skies|Rayquaza|Full Art|PSA 1": {
@@ -1381,6 +1433,10 @@
 "147672640392": {
 "total": 260.05,
 "last_seen": "2026-11-09"
+},
+"198873062575": {
+"total": 227.51,
+"last_seen": "2026-12-19"
 }
 },
 "EN|Promo DP47|Rayquaza|LV.X|PSA 2": {
@@ -1391,6 +1447,10 @@
 "820247053467": {
 "total": 202.39,
 "last_seen": "2026-11-09"
+},
+"307311516174": {
+"total": 165.59,
+"last_seen": "2026-12-19"
 }
 },
 "JP|JP Promo XY-P #122|Rayquaza|EX|PSA 9": {
@@ -1415,8 +1475,8 @@
 "last_seen": "2026-11-09"
 },
 "880067657898": {
-"total": 198.4,
-"last_seen": "2026-11-09"
+"total": 165.59,
+"last_seen": "2026-12-19"
 },
 "227606051939": {
 "total": 198.31,
@@ -1425,12 +1485,20 @@
 "940145417917": {
 "total": 234.44,
 "last_seen": "2026-12-07"
+},
+"920255568016": {
+"total": 264.75,
+"last_seen": "2026-12-19"
 }
 },
 "EN|Promo XY66|Rayquaza|EX|PSA 1": {
 "137846251128": {
-"total": 164.26,
-"last_seen": "2026-11-09"
+"total": 172.16,
+"last_seen": "2026-12-19"
+},
+"880068745899": {
+"total": 165.6,
+"last_seen": "2026-12-19"
 }
 },
 "EN|XY Roaring Skies|Rayquaza|Std|RH|PSA 6": {
@@ -1461,8 +1529,8 @@
 "last_seen": "2026-11-09"
 },
 "206614320267": {
-"total": 153.61,
-"last_seen": "2026-11-09"
+"total": 160.92,
+"last_seen": "2026-12-19"
 },
 "287401883917": {
 "total": 162.47,
@@ -1495,8 +1563,8 @@
 },
 "EN|Promo BW47|Rayquaza|EX|PSA 1": {
 "206605253162": {
-"total": 149.17,
-"last_seen": "2026-11-09"
+"total": 156.23,
+"last_seen": "2026-12-19"
 }
 },
 "EN|BW Dragons Exalted|Rayquaza|EX|PSA 7": {
@@ -1547,18 +1615,26 @@
 "206682239752": {
 "total": 220.66,
 "last_seen": "2026-11-08"
+},
+"407274955213": {
+"total": 153.3,
+"last_seen": "2026-12-19"
 }
 },
 "EN|Promo XY73|Rayquaza|EX|PSA 1": {
 "206605027344": {
-"total": 158.04,
-"last_seen": "2026-11-09"
+"total": 165.6,
+"last_seen": "2026-12-19"
 }
 },
 "JP|XY|Rayquaza|EX|PSA 10": {
 "398343690111": {
-"total": 221.02,
-"last_seen": "2026-11-09"
+"total": 176.85,
+"last_seen": "2026-12-19"
+},
+"206771032896": {
+"total": 237.73,
+"last_seen": "2026-12-19"
 }
 },
 "JP|XY|Blaziken|Mega EX|PSA 10": {
@@ -1579,8 +1655,8 @@
 },
 "EN|XY Roaring Skies|Rayquaza|Mega EX|PSA 3": {
 "900003941252": {
-"total": 244.73,
-"last_seen": "2026-11-09"
+"total": 252.17,
+"last_seen": "2026-12-19"
 }
 },
 "JP|XY|Rayquaza|EX|PSA 9": {
@@ -1599,6 +1675,14 @@
 "377629784994": {
 "total": 191.75,
 "last_seen": "2026-11-09"
+},
+"820288838538": {
+"total": 80.29,
+"last_seen": "2026-12-19"
+},
+"820342695838": {
+"total": 93.32,
+"last_seen": "2026-12-19"
 }
 },
 "EN|XY Roaring Skies|Rayquaza|Full Art|PSA 3": {
@@ -1655,8 +1739,8 @@
 },
 "EN|Promo XY69|Rayquaza|EX|PSA 4": {
 "237097470868": {
-"total": 158.04,
-"last_seen": "2026-11-08"
+"total": 165.6,
+"last_seen": "2026-12-19"
 },
 "267711692191": {
 "total": 202.38,
@@ -1669,8 +1753,8 @@
 },
 "EN|BW Dragons Exalted|Rayquaza|Full Art|PSA 8": {
 "407338076352": {
-"total": 246.74,
-"last_seen": "2026-11-09"
+"total": 137.48,
+"last_seen": "2026-12-19"
 }
 },
 "EN|XY|Rayquaza|Std|PSA 9": {
@@ -24455,6 +24539,10 @@
 "820323100528": {
 "total": 135.86,
 "last_seen": "2026-11-09"
+},
+"860193991967": {
+"total": 169.11,
+"last_seen": "2026-12-19"
 }
 },
 "EN|EX Emerald|Sceptile|Std|PSA 6": {
@@ -24827,6 +24915,10 @@
 "307242932020": {
 "total": 188.2,
 "last_seen": "2026-11-09"
+},
+"287732709231": {
+"total": 165.6,
+"last_seen": "2026-12-19"
 }
 },
 "EN|EX Emerald|Rhydon|Std|PSA 8": {
@@ -25143,8 +25235,8 @@
 },
 "JP|XY Emerald Break|Rayquaza|EX|PSA 9": {
 "820209957095": {
-"total": 207.72,
-"last_seen": "2026-11-09"
+"total": 165.6,
+"last_seen": "2026-12-19"
 }
 },
 "EN|EX Emerald|Shroomish|Std|RH|PSA 8": {
@@ -34601,8 +34693,8 @@
 },
 "EN|EX Dragon|Rayquaza|Std|PSA 7": {
 "327401293106": {
-"total": 168.31,
-"last_seen": "2026-11-09"
+"total": 115.47,
+"last_seen": "2026-12-19"
 }
 },
 "EN|BW Dragons Exalted|Bouffalant|Std|PSA 8": {
@@ -39431,6 +39523,10 @@
 "227605392254": {
 "total": 195.54,
 "last_seen": "2026-11-09"
+},
+"237258730368": {
+"total": 137.48,
+"last_seen": "2026-12-19"
 }
 },
 "EN|XY Roaring Skies|Shaymin|Full Art|PSA 7": {
@@ -48767,6 +48863,10 @@
 "307273483385": {
 "total": 77.11,
 "last_seen": "2026-11-09"
+},
+"860049028296": {
+"total": 252.18,
+"last_seen": "2026-12-19"
 }
 },
 "EN|Black Star Promo|Mew|Full Art|PSA 6": {
@@ -49551,6 +49651,10 @@
 "900065179137": {
 "total": 197.96,
 "last_seen": "2026-11-09"
+},
+"407338852326": {
+"total": 212.46,
+"last_seen": "2026-12-19"
 }
 },
 "JP|XY|Rayquaza|Mega EX|PSA 9": {
@@ -54689,6 +54793,302 @@
 "800842551718": {
 "total": 95.3,
 "last_seen": "2026-12-18"
+}
+},
+"EN|EX Crystal Guardians|Torchic|Std|PSA 5": {
+"880205573169": {
+"total": 174.78,
+"last_seen": "2026-12-19"
+},
+"880205580744": {
+"total": 275.3,
+"last_seen": "2026-12-19"
+}
+},
+"EN|EX Crystal Guardians|Mudkip|Std|PSA 4": {
+"880205582385": {
+"total": 275.3,
+"last_seen": "2026-12-19"
+}
+},
+"EN|EX FireRed & LeafGreen|Charmander|Gold Star|PSA 5": {
+"880205564195": {
+"total": 225.04,
+"last_seen": "2026-12-19"
+}
+},
+"EN|EX Emerald|Pichu|Gold Star|PSA 5": {
+"880205570069": {
+"total": 225.04,
+"last_seen": "2026-12-19"
+}
+},
+"EN|JP Promo BW-P #144|Rayquaza|Shining|PSA 6": {
+"880205223460": {
+"total": 225.04,
+"last_seen": "2026-12-19"
+}
+},
+"EN|EX Dragon Frontiers|Chikorita|Std|PSA 7": {
+"880205791901": {
+"total": 245.14,
+"last_seen": "2026-12-19"
+}
+},
+"EN|Promo DP47|Rayquaza|LV.X|PSA 4": {
+"960300189343": {
+"total": 156.22,
+"last_seen": "2026-12-19"
+},
+"880198564189": {
+"total": 207.78,
+"last_seen": "2026-12-19"
+}
+},
+"EN|Promo DP47|Rayquaza|LV.X|PSA 5": {
+"307341557370": {
+"total": 235.9,
+"last_seen": "2026-12-19"
+},
+"287775078203": {
+"total": 284.63,
+"last_seen": "2026-12-19"
+},
+"900159462766": {
+"total": 278.13,
+"last_seen": "2026-12-19"
+}
+},
+"EN|BW Dragons Exalted|Rayquaza|EX|PSA 9": {
+"880219312260": {
+"total": 193.71,
+"last_seen": "2026-12-19"
+},
+"407442741802": {
+"total": 193.71,
+"last_seen": "2026-12-19"
+},
+"237236524621": {
+"total": 231.21,
+"last_seen": "2026-12-19"
+}
+},
+"EN|Promo XY73|Rayquaza|EX|PSA 7": {
+"327494020522": {
+"total": 156.23,
+"last_seen": "2026-12-19"
+}
+},
+"EN|EX Delta Species|Rayquaza|Std|PSA 1": {
+"267875242626": {
+"total": 259.33,
+"last_seen": "2026-12-19"
+},
+"227616192338": {
+"total": 212.47,
+"last_seen": "2026-12-19"
+}
+},
+"EN|EX Holon Phantoms|Rayquaza|Std|PSA 6": {
+"128242718185": {
+"total": 200.25,
+"last_seen": "2026-12-19"
+}
+},
+"JP|JP Promo BW-P #144|Rayquaza|Std|PSA 8": {
+"137891395597": {
+"total": 250.9,
+"last_seen": "2026-12-19"
+},
+"407434761432": {
+"total": 230.28,
+"last_seen": "2026-12-19"
+}
+},
+"JP|EX Holon Phantoms|Rayquaza|Std+1st|PSA 5": {
+"900157730362": {
+"total": 254.65,
+"last_seen": "2026-12-19"
+}
+},
+"EN|EX Deoxys|Rayquaza|Std|PSA 5": {
+"820271639815": {
+"total": 210.59,
+"last_seen": "2026-12-19"
+}
+},
+"EN|Promo XY66|Rayquaza|EX|PSA 4": {
+"880029659065": {
+"total": 99.98,
+"last_seen": "2026-12-19"
+}
+},
+"EN|EX Holon Phantoms|Rayquaza|Std|PSA 5": {
+"377739638539": {
+"total": 273.38,
+"last_seen": "2026-12-19"
+},
+"117572173479": {
+"total": 282.77,
+"last_seen": "2026-12-19"
+}
+},
+"EN|Promo BW47|Rayquaza|EX|PSA 7": {
+"307333577779": {
+"total": 132.8,
+"last_seen": "2026-12-19"
+},
+"900121420165": {
+"total": 204.8,
+"last_seen": "2026-12-19"
+},
+"128246485151": {
+"total": 131.85,
+"last_seen": "2026-12-19"
+},
+"307317596723": {
+"total": 184.34,
+"last_seen": "2026-12-19"
+}
+},
+"EN|Promo XY64|Rayquaza|Std|PSA 4": {
+"117571225525": {
+"total": 71.87,
+"last_seen": "2026-12-19"
+},
+"307340505109": {
+"total": 76.56,
+"last_seen": "2026-12-19"
+}
+},
+"EN|JP Promo BW-P #144|Rayquaza|Std|PSA 8": {
+"880110719764": {
+"total": 240.59,
+"last_seen": "2026-12-19"
+}
+},
+"EN|EX Delta Species|Rayquaza|Std|PSA 8": {
+"287718575333": {
+"total": 283.53,
+"last_seen": "2026-12-19"
+}
+},
+"EN|XY Roaring Skies|Rayquaza|Full Art|PSA 5": {
+"287795443538": {
+"total": 268.71,
+"last_seen": "2026-12-19"
+}
+},
+"EN|Promo XY141|Rayquaza|Std|PSA 6": {
+"307323399415": {
+"total": 128.11,
+"last_seen": "2026-12-19"
+},
+"801020048750": {
+"total": 127.81,
+"last_seen": "2026-12-19"
+}
+},
+"EN|Platinum Supreme Victors|Rayquaza|Std|RH|PSA 7": {
+"168931606465": {
+"total": 274.56,
+"last_seen": "2026-12-19"
+}
+},
+"EN|EX Holon Phantoms|Rayquaza|Std|PSA 7": {
+"900165069003": {
+"total": 193.71,
+"last_seen": "2026-12-19"
+}
+},
+"EN|BW Legendary Treasures|Rayquaza|Std|PSA 7": {
+"227666478303": {
+"total": 240.58,
+"last_seen": "2026-12-19"
+}
+},
+"EN|Promo XY64|Rayquaza|Std|PSA 6": {
+"960295381924": {
+"total": 189.02,
+"last_seen": "2026-12-19"
+}
+},
+"EN|Platinum Supreme Victors|Rayquaza|Std|RH|PSA 4": {
+"117571227850": {
+"total": 99.99,
+"last_seen": "2026-12-19"
+}
+},
+"JP|Vending/Promo (JP)|Rayquaza|Std|PSA 6": {
+"137967723821": {
+"total": 218.09,
+"last_seen": "2026-12-19"
+}
+},
+"JP|JP Promo BW-P #144|Rayquaza|EX|PSA 8": {
+"377420795241": {
+"total": 258.4,
+"last_seen": "2026-12-19"
+}
+},
+"EN|XY Emerald Break|Rayquaza|EX|PSA 10": {
+"206764921975": {
+"total": 231.33,
+"last_seen": "2026-12-19"
+}
+},
+"EN|BW Dragon Vault|Rayquaza|EX|PSA 6": {
+"960188348712": {
+"total": 212.47,
+"last_seen": "2026-12-19"
+}
+},
+"JP|PCG (JP)|Rayquaza|Std|PSA 8": {
+"137941138042": {
+"total": 270.58,
+"last_seen": "2026-12-19"
+}
+},
+"EN|XY Roaring Skies|Rayquaza|EX|PSA 9": {
+"900180296827": {
+"total": 220.9,
+"last_seen": "2026-12-19"
+}
+},
+"EN|Platinum Supreme Victors|Rayquaza|Std|PSA 4": {
+"128239441733": {
+"total": 224.64,
+"last_seen": "2026-12-19"
+}
+},
+"EN|Promo XY69|Rayquaza|EX|PSA 2": {
+"820115867389": {
+"total": 118.73,
+"last_seen": "2026-12-19"
+}
+},
+"EN|Vending/Promo (JP)|Rayquaza|Std|PSA 7": {
+"227645960702": {
+"total": 135.57,
+"last_seen": "2026-12-19"
+}
+},
+"EN|POP Series|Rayquaza|Std|PSA 6": {
+"117572653991": {
+"total": 278.08,
+"last_seen": "2026-12-19"
+}
+},
+"EN|JP Promo BW-P #144|Rayquaza|Std|PSA 1": {
+"237258434648": {
+"total": 165.58,
+"last_seen": "2026-12-19"
+}
+},
+"EN|Vending/Promo (JP)|Rayquaza|LEGEND|PSA 7": {
+"336936002880": {
+"total": 212.47,
+"last_seen": "2026-12-19"
 }
 }
 }
