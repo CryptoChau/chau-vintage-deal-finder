@@ -747,7 +747,8 @@
 "407274955213": "2026-12-19",
 "407415585447": "2026-12-19",
 "168914626919": "2026-12-19",
-"168914598051": "2026-12-19"
+"168914598051": "2026-12-19",
+"198880013460": "2026-12-21"
 },
 "history": {
 "EN|Promo DP45|Charizard|LV.X|PSA 1": {
@@ -2668,6 +2669,10 @@
 "206452942249": {
 "total": 96.05,
 "last_seen": "2026-11-09"
+},
+"820510312982": {
+"total": 90.79,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set 2|Ninetales|Std|PSA 7": {
@@ -2758,6 +2763,10 @@
 "960175823309": {
 "total": 96.05,
 "last_seen": "2026-11-09"
+},
+"128260368572": {
+"total": 100.19,
+"last_seen": "2026-12-21"
 }
 },
 "JP|Base Set|Bulbasaur|Std|PSA 4": {
@@ -2868,6 +2877,10 @@
 "257844170507": {
 "total": 158.04,
 "last_seen": "2026-11-09"
+},
+"840240133825": {
+"total": 259.96,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set 2|Venusaur|Std|PSA 5": {
@@ -2994,6 +3007,10 @@
 "800888694928": {
 "total": 113.7,
 "last_seen": "2026-11-09"
+},
+"801065966828": {
+"total": 156.57,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set 2|Chansey|Std|PSA 7": {
@@ -3078,6 +3095,10 @@
 "820312410427": {
 "total": 158.04,
 "last_seen": "2026-11-09"
+},
+"801063001213": {
+"total": 175.37,
+"last_seen": "2026-12-21"
 }
 },
 "JP|Base Set|Gastly|Std|PSA 9": {
@@ -3138,6 +3159,10 @@
 "820334180659": {
 "total": 135.87,
 "last_seen": "2026-11-09"
+},
+"307344019240": {
+"total": 151.88,
+"last_seen": "2026-12-21"
 }
 },
 "JP|Base Set|Zapdos|Std|PSA 7": {
@@ -3202,6 +3227,14 @@
 "920119103724": {
 "total": 280.45,
 "last_seen": "2026-11-09"
+},
+"407446513523": {
+"total": 222.36,
+"last_seen": "2026-12-21"
+},
+"801062779713": {
+"total": 212.96,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set|Alakazam|Std|PSA 8": {
@@ -3254,6 +3287,10 @@
 "900069093572": {
 "total": 174.9,
 "last_seen": "2026-11-09"
+},
+"327519838850": {
+"total": 210.85,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set|Gastly|Std|PSA 10": {
@@ -3266,6 +3303,10 @@
 "900069041384": {
 "total": 281.33,
 "last_seen": "2026-11-09"
+},
+"287810505880": {
+"total": 212.96,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set|Blastoise|Std|PSA 7": {
@@ -3284,6 +3325,14 @@
 "840111786578": {
 "total": 273.34,
 "last_seen": "2026-11-09"
+},
+"307346708821": {
+"total": 241.16,
+"last_seen": "2026-12-21"
+},
+"900184913372": {
+"total": 259.96,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set|Onix|Std|PSA 10": {
@@ -3400,6 +3449,10 @@
 "168844082453": {
 "total": 149.17,
 "last_seen": "2026-11-09"
+},
+"801068522677": {
+"total": 235.51,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set 2|Chansey|Std|PSA 6": {
@@ -3426,6 +3479,18 @@
 "336883985925": {
 "total": 131.43,
 "last_seen": "2026-11-09"
+},
+"801068523302": {
+"total": 195.1,
+"last_seen": "2026-12-21"
+},
+"336953594703": {
+"total": 137.77,
+"last_seen": "2026-12-21"
+},
+"900186144267": {
+"total": 182.6,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set 2|Alakazam|Std|PSA 6": {
@@ -3436,6 +3501,10 @@
 "206453992392": {
 "total": 110.27,
 "last_seen": "2026-11-09"
+},
+"336952411738": {
+"total": 71.98,
+"last_seen": "2026-12-21"
 }
 },
 "JP|Base Set|Nidoran|Std|PSA 9": {
@@ -3508,6 +3577,10 @@
 "860118899191": {
 "total": 71.12,
 "last_seen": "2026-11-09"
+},
+"287807518085": {
+"total": 81.39,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set Shadowless|Vulpix|EX|PSA 5": {
@@ -3560,12 +3633,20 @@
 "366793919728": {
 "total": 98.09,
 "last_seen": "2026-11-08"
+},
+"336952470365": {
+"total": 261.59,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set|Gyarados|Std|PSA 8": {
 "960161575330": {
 "total": 229.15,
 "last_seen": "2026-11-09"
+},
+"147737080096": {
+"total": 193.05,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set|Magneton|Std|PSA 8": {
@@ -3646,6 +3727,10 @@
 "336888414775": {
 "total": 69.35,
 "last_seen": "2026-11-09"
+},
+"820502545716": {
+"total": 127.93,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set|Clefairy|Std|PSA 8": {
@@ -3656,6 +3741,10 @@
 "158254383612": {
 "total": 119.17,
 "last_seen": "2026-11-09"
+},
+"227672044390": {
+"total": 114.27,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set|Nidoking|Std|PSA 8": {
@@ -3884,6 +3973,10 @@
 "168842235659": {
 "total": 95.96,
 "last_seen": "2026-11-08"
+},
+"336952414565": {
+"total": 127.44,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set|Mewtwo|Std|PSA 1": {
@@ -3894,6 +3987,10 @@
 "336888449323": {
 "total": 184.64,
 "last_seen": "2026-11-09"
+},
+"920278375150": {
+"total": 100.19,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set|Magnemite|Std|PSA 4": {
@@ -3988,6 +4085,10 @@
 "880073853675": {
 "total": 126.99,
 "last_seen": "2026-11-09"
+},
+"336952418495": {
+"total": 98.46,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Expedition|Magby|Std|PSA 6": {
@@ -4028,6 +4129,10 @@
 "860116279676": {
 "total": 131.44,
 "last_seen": "2026-11-09"
+},
+"860253114639": {
+"total": 137.78,
+"last_seen": "2026-12-21"
 }
 },
 "JP|Base Set|Ponyta|Std|PSA 9": {
@@ -4130,6 +4235,10 @@
 "267874387032": {
 "total": 205.44,
 "last_seen": "2026-12-19"
+},
+"336952445064": {
+"total": 197.26,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set 1st Ed.|Seel|Std|PSA 1": {
@@ -4254,6 +4363,14 @@
 "307263174808": {
 "total": 120.79,
 "last_seen": "2026-11-08"
+},
+"336952447782": {
+"total": 128.37,
+"last_seen": "2026-12-21"
+},
+"820504154791": {
+"total": 149.05,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set 1st Ed.|Magikarp|Std|PSA 7": {
@@ -4342,6 +4459,10 @@
 "147728968129": {
 "total": 50.73,
 "last_seen": "2026-12-19"
+},
+"336952426781": {
+"total": 85.8,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set 1st Ed.|Koffing|Std|PSA 8": {
@@ -4376,6 +4497,10 @@
 "860103642819": {
 "total": 131.44,
 "last_seen": "2026-11-09"
+},
+"820504154824": {
+"total": 95.3,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set 1st Ed.|Metapod|Std|PSA 9": {
@@ -4498,6 +4623,10 @@
 "900060741127": {
 "total": 135.87,
 "last_seen": "2026-11-08"
+},
+"336952415546": {
+"total": 147.41,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set 1st Ed.|Pidgey|Std|PSA 8": {
@@ -4528,6 +4657,14 @@
 "117500948710": {
 "total": 103.93,
 "last_seen": "2026-11-09"
+},
+"336952439762": {
+"total": 99.54,
+"last_seen": "2026-12-21"
+},
+"820504154811": {
+"total": 92.2,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set|Electabuzz|Std+1st|PSA 6": {
@@ -4560,6 +4697,10 @@
 "287699807067": {
 "total": 134.81,
 "last_seen": "2026-11-09"
+},
+"336952449817": {
+"total": 165.96,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set 1st Ed.|Nidoran|Std|PSA 8": {
@@ -4570,6 +4711,10 @@
 "287793944508": {
 "total": 61.65,
 "last_seen": "2026-12-19"
+},
+"336952429249": {
+"total": 94.71,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set 1st Ed.|Squirtle|EX|PSA 6": {
@@ -4746,6 +4891,10 @@
 "307245574932": {
 "total": 246.73,
 "last_seen": "2026-11-09"
+},
+"960335327132": {
+"total": 194.17,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set Shadowless|Machamp|Std+1st|PSA 6": {
@@ -4770,6 +4919,10 @@
 "336926525162": {
 "total": 100.18,
 "last_seen": "2026-12-19"
+},
+"336952422466": {
+"total": 115.13,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set 1st Ed.|Squirtle|Std|PSA 1": {
@@ -4830,6 +4983,14 @@
 "860113203398": {
 "total": 230.95,
 "last_seen": "2026-11-09"
+},
+"860250027746": {
+"total": 243.23,
+"last_seen": "2026-12-21"
+},
+"198880013460": {
+"total": 162.69,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set 1st Ed.|Magmar|Std|PSA 6": {
@@ -4848,12 +5009,20 @@
 "307257226229": {
 "total": 131.43,
 "last_seen": "2026-11-09"
+},
+"840238153200": {
+"total": 175.36,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set 1st Ed.|Poliwag|Std|PSA 8": {
 "900051690036": {
 "total": 100.4,
 "last_seen": "2026-11-09"
+},
+"336952433696": {
+"total": 119.45,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set 1st Ed.|Poliwag|Std|PSA 6": {
@@ -5078,6 +5247,10 @@
 "900073095112": {
 "total": 192.28,
 "last_seen": "2026-11-09"
+},
+"257909056476": {
+"total": 180.0,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set Shadowless|Bulbasaur|Std|PSA 5": {
@@ -5112,6 +5285,10 @@
 "117503982821": {
 "total": 67.58,
 "last_seen": "2026-11-09"
+},
+"336953719131": {
+"total": 98.57,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set Shadowless|Wartortle|Std|PSA 8": {
@@ -5232,6 +5409,10 @@
 "900052086126": {
 "total": 113.7,
 "last_seen": "2026-11-09"
+},
+"880226110669": {
+"total": 109.58,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set Shadowless|Ponyta|Std|PSA 9": {
@@ -5334,6 +5515,10 @@
 "336877335778": {
 "total": 193.51,
 "last_seen": "2026-11-09"
+},
+"327519838852": {
+"total": 205.54,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set Shadowless|Weedle|Std+1st|PSA 9": {
@@ -5404,6 +5589,10 @@
 "407317021033": {
 "total": 143.96,
 "last_seen": "2026-11-09"
+},
+"840234726468": {
+"total": 77.81,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set Shadowless|Ivysaur|Std|PSA 8": {
@@ -5428,6 +5617,10 @@
 "267826824481": {
 "total": 77.28,
 "last_seen": "2026-11-09"
+},
+"336952493320": {
+"total": 90.21,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set Shadowless|Weedle|Std|PSA 5": {
@@ -5514,6 +5707,10 @@
 "407318332619": {
 "total": 186.07,
 "last_seen": "2026-11-09"
+},
+"307343828587": {
+"total": 212.96,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set Shadowless|Hitmonchan|Std|PSA 7": {
@@ -16832,6 +17029,10 @@
 "287714439525": {
 "total": 64.92,
 "last_seen": "2026-11-09"
+},
+"257908333048": {
+"total": 71.98,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Aquapolis|Ampharos|Std|PSA 1": {
@@ -17276,6 +17477,10 @@
 "960170669826": {
 "total": 135.86,
 "last_seen": "2026-11-09"
+},
+"147738047975": {
+"total": 156.57,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Gym Challenge|Koga's Beedrill|Std|PSA 7": {
@@ -17322,6 +17527,18 @@
 "407179951864": {
 "total": 183.62,
 "last_seen": "2026-11-09"
+},
+"336953938481": {
+"total": 163.04,
+"last_seen": "2026-12-21"
+},
+"138020636287": {
+"total": 156.57,
+"last_seen": "2026-12-21"
+},
+"198880017933": {
+"total": 156.92,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set 2|Victreebel|Std|PSA 9": {
@@ -17334,6 +17551,10 @@
 "287544453933": {
 "total": 116.36,
 "last_seen": "2026-11-09"
+},
+"900184967759": {
+"total": 95.49,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Jungle|Venomoth|Std|PSA 8": {
@@ -17614,6 +17835,10 @@
 "267831205163": {
 "total": 202.38,
 "last_seen": "2026-11-09"
+},
+"206781769822": {
+"total": 165.97,
+"last_seen": "2026-12-21"
 }
 },
 "JP|Base Set|Magikarp|Std|PSA 9": {
@@ -17718,6 +17943,10 @@
 "860113213507": {
 "total": 218.27,
 "last_seen": "2026-11-09"
+},
+"377748733342": {
+"total": 227.07,
+"last_seen": "2026-12-21"
 }
 },
 "JP|Base Set|Dragonair|Std|PSA 8": {
@@ -17792,6 +18021,14 @@
 "307256541475": {
 "total": 166.91,
 "last_seen": "2026-11-09"
+},
+"377751347729": {
+"total": 259.96,
+"last_seen": "2026-12-21"
+},
+"147736684833": {
+"total": 258.08,
+"last_seen": "2026-12-21"
 }
 },
 "JP|Base Set|Pikachu|Std|PSA 2": {
@@ -17828,6 +18065,14 @@
 "307245400461": {
 "total": 246.74,
 "last_seen": "2026-11-08"
+},
+"407445307560": {
+"total": 136.62,
+"last_seen": "2026-12-21"
+},
+"377748736230": {
+"total": 98.31,
+"last_seen": "2026-12-21"
 }
 },
 "JP|Base Set|Magneton|Std|PSA 9": {
@@ -17844,6 +18089,14 @@
 "900043548937": {
 "total": 139.42,
 "last_seen": "2026-11-09"
+},
+"900186134074": {
+"total": 162.9,
+"last_seen": "2026-12-21"
+},
+"117573304549": {
+"total": 109.58,
+"last_seen": "2026-12-21"
 }
 },
 "JP|Base Set|Machamp|Std|PSA 7": {
@@ -18052,6 +18305,10 @@
 "117490415323": {
 "total": 140.3,
 "last_seen": "2026-11-09"
+},
+"327517752228": {
+"total": 95.47,
+"last_seen": "2026-12-21"
 }
 },
 "JP|Base Set|Electrode|Std|PSA 9": {
@@ -18072,6 +18329,10 @@
 "800892765363": {
 "total": 240.52,
 "last_seen": "2026-11-09"
+},
+"860252987306": {
+"total": 153.8,
+"last_seen": "2026-12-21"
 }
 },
 "JP|Base Set|Blastoise|Std|PSA 2": {
@@ -18118,6 +18379,10 @@
 "900040682749": {
 "total": 201.51,
 "last_seen": "2026-11-09"
+},
+"407444711013": {
+"total": 207.32,
+"last_seen": "2026-12-21"
 }
 },
 "JP|Base Set|Bulbasaur|Std|PSA 1": {
@@ -18128,6 +18393,10 @@
 "860074656364": {
 "total": 190.27,
 "last_seen": "2026-11-09"
+},
+"860252664011": {
+"total": 147.49,
+"last_seen": "2026-12-21"
 }
 },
 "JP|No Rarity (JP)|Diglett|Std|PSA 6": {
@@ -18148,6 +18417,10 @@
 "900032302274": {
 "total": 158.04,
 "last_seen": "2026-11-09"
+},
+"117573303448": {
+"total": 137.78,
+"last_seen": "2026-12-21"
 }
 },
 "JP|Base Set|Porygon|Std|PSA 8": {
@@ -18210,6 +18483,10 @@
 "117480539531": {
 "total": 139.42,
 "last_seen": "2026-11-09"
+},
+"801068522689": {
+"total": 222.35,
+"last_seen": "2026-12-21"
 }
 },
 "JP|Base Set|Hitmonchan|Std|PSA 5": {
@@ -18252,6 +18529,10 @@
 "117479584819": {
 "total": 91.51,
 "last_seen": "2026-11-09"
+},
+"900185344854": {
+"total": 98.78,
+"last_seen": "2026-12-21"
 }
 },
 "JP|Base Set|Diglett|Std|PSA 8": {
@@ -20014,6 +20295,10 @@
 "307166354886": {
 "total": 236.98,
 "last_seen": "2026-11-09"
+},
+"900179197557": {
+"total": 231.76,
+"last_seen": "2026-12-21"
 }
 },
 "JP|No Rarity (JP)|Magmar|Std|PSA 6": {
@@ -20032,6 +20317,10 @@
 "137657692760": {
 "total": 273.34,
 "last_seen": "2026-11-09"
+},
+"307341409048": {
+"total": 184.77,
+"last_seen": "2026-12-21"
 }
 },
 "JP|No Rarity (JP)|Wartortle|Std|PSA 5": {
@@ -20072,6 +20361,10 @@
 "366498009768": {
 "total": 193.52,
 "last_seen": "2026-11-09"
+},
+"801062631894": {
+"total": 189.93,
+"last_seen": "2026-12-21"
 }
 },
 "JP|No Rarity (JP)|Erika's Exeggutor|Std|PSA 9": {
@@ -43670,6 +43963,10 @@
 "920101749943": {
 "total": 114.61,
 "last_seen": "2026-11-09"
+},
+"138023004894": {
+"total": 165.96,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Expedition|Typhlosion|Std|PSA 5": {
@@ -43726,6 +44023,10 @@
 "117487188868": {
 "total": 273.33,
 "last_seen": "2026-11-09"
+},
+"117576837827": {
+"total": 255.02,
+"last_seen": "2026-12-21"
 }
 },
 "JP|Expedition|Jynx|Std+1st|PSA 9": {
@@ -44554,6 +44855,10 @@
 "860112683603": {
 "total": 167.06,
 "last_seen": "2026-11-09"
+},
+"900184968797": {
+"total": 180.07,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set|Venusaur|EX|PSA 6": {
@@ -44564,6 +44869,10 @@
 "880096926620": {
 "total": 166.03,
 "last_seen": "2026-11-09"
+},
+"237264978512": {
+"total": 147.17,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Black Star Promo #24|Pikachu|Std|PSA 10": {
@@ -46690,6 +46999,14 @@
 "128183132117": {
 "total": 55.15,
 "last_seen": "2026-11-09"
+},
+"920276794867": {
+"total": 71.05,
+"last_seen": "2026-12-21"
+},
+"960335365952": {
+"total": 48.48,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set|Poliwag|Std|PSA 10": {
@@ -48122,6 +48439,10 @@
 "267837628112": {
 "total": 152.9,
 "last_seen": "2026-11-09"
+},
+"377748733069": {
+"total": 204.51,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set 1st Ed.|Dragonair|Std|PSA 2": {
@@ -48134,6 +48455,10 @@
 "860125127519": {
 "total": 119.06,
 "last_seen": "2026-11-09"
+},
+"860250123750": {
+"total": 124.67,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set|Pikachu|Std|PSA 6": {
@@ -50842,6 +51167,10 @@
 "377701945715": {
 "total": 115.26,
 "last_seen": "2026-12-19"
+},
+"860253108368": {
+"total": 191.53,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set|Hitmonchan|Std|PSA 6": {
@@ -54764,6 +55093,10 @@
 "307314807639": {
 "total": 100.46,
 "last_seen": "2026-12-18"
+},
+"198883352492": {
+"total": 115.38,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set|Raichu|Std|PSA 2": {
@@ -54794,6 +55127,10 @@
 "327480947674": {
 "total": 118.72,
 "last_seen": "2026-12-18"
+},
+"840237275083": {
+"total": 100.19,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Team Rocket|Dark Dugtrio|Std|PSA 8": {
@@ -55298,6 +55635,10 @@
 "336941450310": {
 "total": 221.17,
 "last_seen": "2026-12-19"
+},
+"960336770289": {
+"total": 222.35,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set 1st Ed.|Staryu|Std|PSA 9": {
@@ -55370,6 +55711,10 @@
 "820470742249": {
 "total": 71.99,
 "last_seen": "2026-12-19"
+},
+"336952468359": {
+"total": 83.27,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set 1st Ed.|Ivysaur|Std|PSA 5": {
@@ -55388,6 +55733,10 @@
 "287793951417": {
 "total": 100.18,
 "last_seen": "2026-12-19"
+},
+"336952424798": {
+"total": 114.49,
+"last_seen": "2026-12-21"
 }
 },
 "EN|Base Set 1st Ed.|Caterpie|EX|PSA 6": {
@@ -55620,6 +55969,298 @@
 "287773455952": {
 "total": 188.9,
 "last_seen": "2026-12-19"
+}
+},
+"EN|Base Set|Weedle|Std|PSA 10": {
+"327519839329": {
+"total": 184.3,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set|Kadabra|Std|PSA 6": {
+"327519838884": {
+"total": 48.36,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set|Machop|Std|PSA 10": {
+"327519838856": {
+"total": 131.2,
+"last_seen": "2026-12-21"
+}
+},
+"JP|Base Set 1st Ed.|Machoke|Std|PSA 7": {
+"801068522613": {
+"total": 89.84,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set|Alakazam|Std|PSA 6": {
+"198883366762": {
+"total": 105.6,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set Shadowless|Mewtwo|EX|PSA 6": {
+"168940939353": {
+"total": 203.56,
+"last_seen": "2026-12-21"
+}
+},
+"JP|No Rarity (JP)|Abra|Std|PSA 5": {
+"900186140315": {
+"total": 231.86,
+"last_seen": "2026-12-21"
+}
+},
+"JP|Base Set 1st Ed.|Arbok|Std|PSA 6": {
+"138021702509": {
+"total": 124.82,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set|Raichu|Std|PSA 6": {
+"198882384966": {
+"total": 88.91,
+"last_seen": "2026-12-21"
+}
+},
+"JP|Base Set|Charizard|Std|PSA 1": {
+"198882317723": {
+"total": 227.07,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set|Zapdos|Std|PSA 9": {
+"336952678443": {
+"total": 203.56,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set|Nidoking|Std|PSA 6": {
+"227671042433": {
+"total": 86.09,
+"last_seen": "2026-12-21"
+}
+},
+"JP|Base Set|Chansey|Std|PSA 5": {
+"900185345533": {
+"total": 106.66,
+"last_seen": "2026-12-21"
+}
+},
+"JP|Base Set|Magneton|Std|PSA 6": {
+"900185343253": {
+"total": 108.73,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set|Hitmonchan|Std|PSA 1": {
+"267878032197": {
+"total": 90.49,
+"last_seen": "2026-12-21"
+}
+},
+"JP|Base Set 1st Ed.|Magikarp|Std|PSA 8": {
+"801065966638": {
+"total": 201.68,
+"last_seen": "2026-12-21"
+}
+},
+"JP|Base Set Shadowless|Abra|Std|PSA 9": {
+"820506670109": {
+"total": 204.91,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set Shadowless|Bulbasaur|Std|PSA 9": {
+"336952497778": {
+"total": 259.96,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set|Zapdos|EX|PSA 6": {
+"206781802124": {
+"total": 81.38,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set 1st Ed.|Dugtrio|Std|PSA 8": {
+"336952442603": {
+"total": 259.96,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set 1st Ed.|Sandshrew|Std|PSA 8": {
+"336952437577": {
+"total": 88.49,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set 1st Ed.|Poliwhirl|Std|PSA 7": {
+"336952420545": {
+"total": 119.45,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set 1st Ed.|Vulpix|Std|PSA 6": {
+"267877944417": {
+"total": 118.98,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set 2|Magneton|Std|PSA 4": {
+"128261878705": {
+"total": 72.53,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set Shadowless|Poliwrath|EX|PSA 5": {
+"336952340036": {
+"total": 115.04,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set Shadowless|Clefairy|EX|PSA 5": {
+"860250373587": {
+"total": 108.97,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set Shadowless|Clefairy|Std|PSA 4": {
+"860250374519": {
+"total": 96.96,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set Shadowless|Clefairy|Std|PSA 7": {
+"336952311595": {
+"total": 208.83,
+"last_seen": "2026-12-21"
+}
+},
+"JP|Base Set 1st Ed.|Meowth|Std|PSA 9": {
+"377750544458": {
+"total": 156.57,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set 2|Squirtle|Std|PSA 10": {
+"257907603330": {
+"total": 277.07,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set 1st Ed.|Voltorb|Std|PSA 9": {
+"860250137969": {
+"total": 250.56,
+"last_seen": "2026-12-21"
+},
+"267877769093": {
+"total": 231.76,
+"last_seen": "2026-12-21"
+}
+},
+"JP|Base Set|Staryu|Std|PSA 8": {
+"366894752444": {
+"total": 216.72,
+"last_seen": "2026-12-21"
+}
+},
+"JP|Base Set|Azumarill|Std|PSA 9": {
+"206780878666": {
+"total": 198.58,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set 1st Ed.|Raticate|Std|PSA 8": {
+"820504154818": {
+"total": 107.71,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set 1st Ed.|Vulpix|Std|PSA 8": {
+"820504154827": {
+"total": 112.87,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set Shadowless|Blastoise|Std|PSA 3": {
+"801062785790": {
+"total": 250.56,
+"last_seen": "2026-12-21"
+}
+},
+"JP|No Rarity (JP)|Voltorb|Std|PSA 6": {
+"801062697882": {
+"total": 128.38,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set|Poliwhirl|Std|PSA 7": {
+"336951084571": {
+"total": 60.71,
+"last_seen": "2026-12-21"
+}
+},
+"JP|No Rarity (JP)|Squirtle|Std|PSA 5": {
+"307341351804": {
+"total": 278.75,
+"last_seen": "2026-12-21"
+}
+},
+"JP|No Rarity (JP)|Abra|Std|PSA 7": {
+"801062613217": {
+"total": 193.23,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set 2|Gyarados|Std|PSA 9": {
+"257906343623": {
+"total": 283.44,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set|Pikachu|Std|PSA 1": {
+"198880020816": {
+"total": 116.53,
+"last_seen": "2026-12-21"
+}
+},
+"JP|Base Set|Magneton|Std|PSA 3": {
+"336950451089": {
+"total": 116.06,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set Shadowless|Kadabra|Std|PSA 9": {
+"307343833126": {
+"total": 212.96,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set Shadowless|Abra|Std|PSA 9": {
+"307343826189": {
+"total": 81.35,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set Shadowless|Staryu|Std|PSA 9": {
+"840234748985": {
+"total": 63.41,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Base Set|Zapdos|Std|PSA 5": {
+"860247670561": {
+"total": 76.69,
+"last_seen": "2026-12-21"
+}
+},
+"EN|Expedition|Pichu|Std|PSA 9": {
+"307343792731": {
+"total": 256.19,
+"last_seen": "2026-12-21"
 }
 }
 }
