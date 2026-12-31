@@ -605,8 +605,8 @@
 "last_seen": "2026-11-11"
 },
 "860132940340": {
-"total": 111.44,
-"last_seen": "2026-11-24"
+"total": 109.49,
+"last_seen": "2026-12-31"
 }
 },
 "EN|Black Star Promo|Charizard|EX|PSA 8": {
@@ -56939,8 +56939,8 @@
 },
 "JP|Vending/Promo (JP)|Umbreon|Std|PSA 8": {
 "860234639688": {
-"total": 227.81,
-"last_seen": "2026-12-26"
+"total": 229.13,
+"last_seen": "2026-12-31"
 }
 },
 "EN|Aquapolis|Espeon|EX|PSA 5": {
@@ -57857,6 +57857,12 @@
 "206580670160": {
 "total": 137.66,
 "last_seen": "2026-12-30"
+}
+},
+"JP|Vending/Promo (JP)|Umbreon|Std|PSA 9": {
+"407468416629": {
+"total": 242.93,
+"last_seen": "2026-12-31"
 }
 }
 }
